@@ -1,4 +1,5 @@
-# 本仓库只存文档与项目索引，实现代码在子模块中（子模块自身管理 .gitignore）
+# Research parent repository. Implementation repositories own their data,
+# source files, CI and ignore rules through Git submodules.
 *.tmp
 *.swp
 .DS_Store
