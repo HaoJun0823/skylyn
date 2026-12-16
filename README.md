@@ -40,11 +40,26 @@ L2 不决定每个实体的微观路线；L3 不把队友的能力当作自己�
 各领域独立拥有实现代码、CI、测试、历史对局、实验数据与开发记录。
 通过 Git submodule 保留可复现的实现版本引用，而不把子仓库的文件提交到主仓库。
 
+**研究纲领 v0.1（工作稿）** — 回答「为什么这样设计」：
+
 - [MANIFESTO.md](MANIFESTO.md)：正式设计纲领、概念定义、五层权责与必要约束。
 - [RESEARCH.md](RESEARCH.md)：论文方向、待检验的研究假设、评价协议和相关工作。
 - [CITATION.md](CITATION.md)：引用方法与学术署名约定。
 - [LICENSE](LICENSE)：研究文本许可。
 - [TRADEMARKS.md](TRADEMARKS.md)：项目名称与标识使用政策。
+
+**架构规范 v1.0（核心设计冻结基线）** — 回答「工程上冻结哪些原则、如何验收」：
+
+- [ARCHITECTURE.md](ARCHITECTURE.md)：五职责、行动权限与协作原则的冻结规范（MUST/SHOULD/MAY）。
+- [CONTRACTS.md](CONTRACTS.md)：层间交互、任务、权限、运行时反馈的工程化契约。
+- [INVARIANTS.md](INVARIANTS.md)：不可违反的架构不变量（审查检查表）。
+- [CONFORMANCE.md](CONFORMANCE.md)：符合性场景、验证等级（C0–C2/E1–E2）与实验计划。
+- [PROVENANCE.md](PROVENANCE.md)：外来文档入库来源与版本层次说明。
+
+> v1.0 是 v0.1 纲领的下游工程细化，不是对当前代码的符合性认证；CONFORMANCE 中的验收仍为待执行计划。
+
+**实现项目（子模块）**：
+
 - `projects/skylyn-vera20k`：第一个实现项目，红色警戒 2 / VERA20K。
 
 `projects/` 中的实现是独立仓库的工作树；父仓库只记录 gitlink。
