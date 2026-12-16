@@ -1,0 +1,3 @@
+[submodule "projects/skylyn-vera20k"]
+	path = projects/skylyn-vera20k
+	url = ../skylyn-vera20k
