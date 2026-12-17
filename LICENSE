@@ -26,10 +26,10 @@ Scope and exclusions
   under projects/, retains its own license. This notice does not relicense
   implementation code, dependencies, third-party content or experiment data.
 - Patent and trademark rights are not granted by CC BY-SA 4.0.
-  See TRADEMARKS.md for guidance on the SkyLyn project names and identity.
+  See docs/policy/TRADEMARKS.md for guidance on the SkyLyn project names and identity.
 - The official logo graphic at assets/skylyn-logo.svg is not covered by this
   license. Its copyright is retained by the author; licensing of the mark is
-  handled separately under TRADEMARKS.md, not granted here.
+  handled separately under docs/policy/TRADEMARKS.md, not granted here.
 - Bibliographic references identify external works; they do not place
   those works under this repository's license.
 - No claim is made to exclusive ownership of abstract ideas, algorithms,
@@ -52,5 +52,5 @@ before the first public release of this research revision.
 指明修改及许可，传播改编材料须遵守相同或兼容许可要求。
 该许可不自动改变子模块代码和数据的许可证，也不授予专利及商标权。
 官方标志图形 assets/skylyn-logo.svg 不在本许可范围内，其著作权由作者保留，
-标志的授权另行按 TRADEMARKS.md 处理，本许可不授予该标志的使用权。
+标志的授权另行按 docs/policy/TRADEMARKS.md 处理，本许可不授予该标志的使用权。
 完整法律条款以上述 Creative Commons 官方链接为准。

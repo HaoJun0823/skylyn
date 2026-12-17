@@ -36,6 +36,8 @@ LLM 可以参与高层决策，却不是低层实时操作的必需依赖。
 L2 不决定每个实体的微观路线；L3 不把队友的能力当作自己的能力。
 游戏机制、可见性和玩家授权是硬约束，不是可由策略得分抵消的偏好。
 
+**完整文档导航见 [docs/README.md](docs/README.md)。**
+
 ## 研究主仓库
 
 本仓库只保存跨游戏设计、研究论证、论文准备和项目关联。
@@ -44,11 +46,11 @@ L2 不决定每个实体的微观路线；L3 不把队友的能力当作自己�
 
 **研究纲领 v0.1（工作稿）** — 回答「为什么这样设计」：
 
-- [MANIFESTO.md](MANIFESTO.md)：正式设计纲领、概念定义、五层权责与必要约束。
-- [RESEARCH.md](RESEARCH.md)：论文方向、待检验的研究假设、评价协议和相关工作。
-- [CITATION.md](CITATION.md)：引用方法与学术署名约定。
+- [MANIFESTO.md](docs/research/MANIFESTO.md)：正式设计纲领、概念定义、五层权责与必要约束。
+- [RESEARCH.md](docs/research/RESEARCH.md)：论文方向、待检验的研究假设、评价协议和相关工作。
+- [CITATION.md](docs/research/CITATION.md)：引用方法与学术署名约定。
 - [LICENSE](LICENSE)：研究文本许可。
-- [TRADEMARKS.md](TRADEMARKS.md)：项目名称与标识使用政策。
+- [TRADEMARKS.md](docs/policy/TRADEMARKS.md)：项目名称与标识使用政策。
 
 **架构规范 v1.0（核心设计冻结基线）** — 回答「工程上冻结哪些原则、如何验收」：
 
@@ -87,7 +89,7 @@ Minecraft、Counter-Strike、Left 4 Dead 2 是待研究的迁移领域，
 原创研究材料采用 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)；
 具体权利范围与例外见 LICENSE。名称及标识使用与文稿许可分开管理。
 官方标志图形 `assets/skylyn-logo.svg` 由作者本人原创，著作权归作者所有、不可冒用，
-不在 CC 授权范围内；使用边界见 [TRADEMARKS.md](TRADEMARKS.md)。
+不在 CC 授权范围内；使用边界见 [TRADEMARKS.md](docs/policy/TRADEMARKS.md)。
 子模块许可证独立，不受主仓库文稿许可自动变更。
 
 引用设计时请保留原作者、标题、版本或提交、来源地址和许可信息。
