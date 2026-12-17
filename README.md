@@ -1,5 +1,7 @@
 # 天翎 · SkyLyn
 
+<img src="assets/skylyn-logo.svg" alt="SkyLyn · 天翎 标志" width="160">
+
 *Independent minds, shared purpose. — 各自思考，共同行动。*
 
 **面向无障碍与人机协作的、基于规则的分层自主行动架构**  
@@ -84,6 +86,8 @@ Minecraft、Counter-Strike、Left 4 Dead 2 是待研究的迁移领域，
 
 原创研究材料采用 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)；
 具体权利范围与例外见 LICENSE。名称及标识使用与文稿许可分开管理。
+官方标志图形 `assets/skylyn-logo.svg` 由作者本人原创，著作权归作者所有、不可冒用，
+不在 CC 授权范围内；使用边界见 [TRADEMARKS.md](TRADEMARKS.md)。
 子模块许可证独立，不受主仓库文稿许可自动变更。
 
 引用设计时请保留原作者、标题、版本或提交、来源地址和许可信息。
