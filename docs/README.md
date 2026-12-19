@@ -7,6 +7,7 @@
 | 文件 | 说明 |
 |---|---|
 | `README.md` | 项目总览、五层架构、文档导航（双语政策见 AGENTS.md） |
+| `PROJECTS.md` | 关联仓库索引：实现项目、远端地址与链接维护约定 |
 | `AGENTS.md` | 仓库工作规范（拟议，双语） |
 | `LICENSE` | 研究文本许可（CC BY-SA 4.0；logo 与商标另有声明） |
 | `ARCHITECTURE.md` | **冻结 v1.0**：五职责、行动权限、协作原则（SHA 见 PROVENANCE） |
@@ -26,6 +27,7 @@
 ## 阅读顺序建议
 
 1. `README.md` 了解项目定位与五层架构；
-2. `MANIFESTO.md`（研究纲领 v0.1）理解设计动机；
-3. 冻结四件套（ARCHITECTURE/CONTRACTS/INVARIANTS/CONFORMANCE）作为实现验收基线；
-4. 需要引用或治理细节时查阅 `docs/` 下对应子目录。
+2. `PROJECTS.md` 了解各独立实现仓库及其远端地址；
+3. `MANIFESTO.md`（研究纲领 v0.1）理解设计动机；
+4. 冻结四件套（ARCHITECTURE/CONTRACTS/INVARIANTS/CONFORMANCE）作为实现验收基线；
+5. 需要引用或治理细节时查阅 `docs/` 下对应子目录。

@@ -42,7 +42,8 @@ L2 不决定每个实体的微观路线；L3 不把队友的能力当作自己�
 
 本仓库只保存跨游戏设计、研究论证、论文准备和项目关联。
 各领域独立拥有实现代码、CI、测试、历史对局、实验数据与开发记录。
-通过 Git submodule 保留可复现的实现版本引用，而不把子仓库的文件提交到主仓库。
+项目之间通过仓库链接关联，而不把实现文件提交到主仓库；
+**完整清单与远端地址见 [PROJECTS.md](PROJECTS.md)**。
 
 **研究纲领 v0.1（工作稿）** — 回答「为什么这样设计」：
 
@@ -62,22 +63,17 @@ L2 不决定每个实体的微观路线；L3 不把队友的能力当作自己�
 
 > v1.0 是 v0.1 纲领的下游工程细化，不是对当前代码的符合性认证；CONFORMANCE 中的验收仍为待执行计划。
 
-**实现项目（子模块）**：
+**实现项目（独立仓库，通过链接关联）**：
 
-- `projects/skylyn-vera20k`：第一个实现项目，红色警戒 2 / VERA20K。
+- `skylyn-vera20k`：第一个实现项目，红色警戒 2 / VERA20K。
+- `skylyn-sc2`：StarCraft II 方向的实现项目。
+- `skylyn-minecraft`：Minecraft 方向的实现项目，目前仅有本地仓库。
+- `vera20k-autoplay`：SkyLyn 之前的 AutoPlay 工作，早期设计证据来源。
 
-`projects/` 中的实现是独立仓库的工作树；父仓库只记录 gitlink。
-Minecraft、Counter-Strike、Left 4 Dead 2 是待研究的迁移领域，
-并非已经实现或通过验证的项目。
-共同代码若确有复用价值，可以成为独立实现仓库，
-也可暂由领域实现保有；研究主仓库本身不承担 Rust workspace 或 SDK 构建。
-
-已有子模块关系由 `.gitmodules` 保存。原相对 URL `../skylyn-vera20k`
-按 Git 的子模块 URL 规则解析；具体克隆方式取决于实际本地或远端仓库位置。
-如需检出已经登记的子模块，在原 Git 工作树执行
-`git submodule update --init --recursive`。
-新增项目时使用 `git submodule add <repo-url> projects/skylyn-<domain>`，
-在主仓库提交对应的 gitlink，不提交实现目录中的普通文件。
+各实现是独立仓库，主仓库不使用 Git submodule，也不记录 gitlink。
+新增项目时在 [PROJECTS.md](PROJECTS.md) 登记项目名、定位与仓库地址，
+不要把实现文件提交到主仓库；研究主仓库本身不承担 Rust workspace 或 SDK 构建。
+具体行为与复现版本以各实现仓库的 commit/tag 为准。
 
 ## 命名、许可与引用
 
@@ -90,7 +86,7 @@ Minecraft、Counter-Strike、Left 4 Dead 2 是待研究的迁移领域，
 具体权利范围与例外见 LICENSE。名称及标识使用与文稿许可分开管理。
 官方标志图形 `assets/skylyn-logo.svg` 由作者本人原创，著作权归作者所有、不可冒用，
 不在 CC 授权范围内；使用边界见 [TRADEMARKS.md](docs/policy/TRADEMARKS.md)。
-子模块许可证独立，不受主仓库文稿许可自动变更。
+关联实现仓库的许可证独立，不受主仓库文稿许可自动变更。
 
 引用设计时请保留原作者、标题、版本或提交、来源地址和许可信息。
 当前是架构研究工作稿，并非已经发表的论文、跨游戏有效性证明或商标注册声明。

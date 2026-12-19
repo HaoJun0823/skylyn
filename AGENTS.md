@@ -3,8 +3,8 @@
 > Proposed repository instructions / 拟议仓库工作规范。经维护者确认后生效。
 
 ## Scope / 适用范围
-- Applies to the SkyLyn umbrella repository. Inspect nested AGENTS.md and tool-specific instruction precedence before working. `projects/skylyn-vera20k` is a Git submodule, not an ordinary directory.
-- 本文件适用于主仓库。进入子模块前检查其独立规范、Git 状态和提交边界；不得默认主仓库规则会被所有工具跨仓库加载。
+- Applies to the SkyLyn umbrella repository. Inspect nested AGENTS.md and tool-specific instruction precedence before working. Implementation projects are independent repositories linked from `PROJECTS.md`; this parent repository contains no Git submodules.
+- 本文件适用于主仓库。进入关联实现仓库前检查其独立规范、Git 状态和提交边界；不得默认主仓库规则会被所有工具跨仓库加载。仓库清单见 `PROJECTS.md`。
 - Follow explicit maintainer instructions; report conflicts with frozen specifications rather than silently changing them. / 遇到维护者要求与冻结规范冲突时，报告并请求明确设计变更。
 
 ## Sources of truth / 权威来源
@@ -28,10 +28,10 @@
 - Do not claim planned experiments passed. Use PASS/FAIL/UNTESTED/BLOCKED/N/A as defined by CONFORMANCE.md.
 
 ## Workflow / 工作流程
-1. Inspect `git status --short`, `git submodule status --recursive`, applicable instructions and relevant source/tests.
+1. Inspect `git status --short`, applicable instructions and relevant source/tests. This repository has no submodules; treat linked implementation repos as separate working trees.
 2. State scope, affected files and risks; separate documentation migration from behavioral changes.
-3. Make minimal coherent changes; preserve unrelated user edits. Never reset, clean, force-push, delete archives or change submodule pointers without authorization.
-4. For Rust changes in the VERA20K submodule, inspect Cargo manifests and toolchain first. Candidate checks: `cargo fmt --all -- --check`, `cargo check --locked`, `cargo test --locked`, `cargo clippy --all-targets --locked`. Run from the correct repository; verify adapter-specific commands separately. Do not claim unrun checks passed.
+3. Make minimal coherent changes; preserve unrelated user edits. Never reset, clean, force-push, delete archives or modify linked repositories without authorization.
+4. For Rust changes in the VERA20K implementation repository, inspect Cargo manifests and toolchain first. Candidate checks: `cargo fmt --all -- --check`, `cargo check --locked`, `cargo test --locked`, `cargo clippy --all-targets --locked`. Run from the correct repository; verify adapter-specific commands separately. Do not claim unrun checks passed.
 5. Review diff, links, language parity, invariant impact and provenance. Report changed files, commands/results, limitations and remaining work.
 
 ## Research, security and licensing / 研究、安全与许可
